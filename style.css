@@ -20,3 +20,23 @@
 .gate-card .lock-symbol{color:var(--accent)}
 .gate-field button:hover{background:#fbe4f2}
 ::selection{background:#f8d5eb;color:#111111}
+
+/* Mejoras de portada */
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:20;background:#fff;padding:10px 14px}
+.kicker{text-transform:none;letter-spacing:0;font-size:.95rem}
+.hero-index h2{font-size:1.15rem;letter-spacing:-.02em}
+.hero-index ol{list-style:none;margin:0 0 14px;padding:0;border-top:2px solid var(--ink)}
+.hero-index li{border-bottom:1px solid var(--line)}
+.hero-index a{display:block;padding:17px 0}
+.hero-index b{display:block;font-size:1.25rem;line-height:1.3;letter-spacing:-.02em}
+.hero-index span{font-size:.85rem;color:var(--muted)}
+.hero-index a:hover b{color:var(--accent)}
+.project-question{background:var(--accent-soft);padding:34px 30px;min-height:190px;display:flex;align-items:end}
+.project-question p{margin:0;color:#600039;font-size:clamp(1.5rem,2.6vw,2.15rem);font-weight:660;line-height:1.18;letter-spacing:-.035em}
+.project:nth-child(even) .project-question{background:var(--ink)}
+.project:nth-child(even) .project-question p{color:#fff}
+@media(max-width:720px){.hero-grid{grid-template-columns:1fr}}
+
+/* Navegación en celular: sin cortes de línea */
+.navlinks a{white-space:nowrap}
+@media(max-width:410px){.navlinks{gap:10px}}
